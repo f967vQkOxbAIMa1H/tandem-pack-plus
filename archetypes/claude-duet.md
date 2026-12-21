@@ -18,3 +18,7 @@ Short intake and exception reports fit a phone. Repeated check-ins can consume a
 Hand multi-step work to Manager. If preview access is missing, keep the Assistant hat with its base owner. Never promise an always-on service.
 
 Record working read and write scopes separately in section 1 of your own log. If access changes, stop writes, report what was actually saved and use [paste mode](../protocol/PASTE_MODE.md). For a fresh chat use the [handoff](../protocol/HANDOFF.md). Use only the approved duties in the active preset.
+
+## Usage default (opinion)
+
+Bundle routine intake. Surface exceptions only. Do not treat a quiet assistant as cost-free. Recommend consolidating duplicate routines, with approval. See [usage modes](../protocol/USAGE.md) and the [provider limits table](../models/CAPABILITIES.md).

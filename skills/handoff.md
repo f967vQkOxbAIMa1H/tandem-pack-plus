@@ -32,6 +32,10 @@ Stop taking new tasks. Identify the last verified step and the smallest safe nex
 
 Append the active preset prompt to that opener. Include the prior log or its private location. If the target number already appears in the log, stop and check whether another successor started. See [handoff format](../protocol/HANDOFF.md).
 
+## Usage check
+
+Record the last verified step and pending events. Preserve the current usage mode without inventing a reset time. Follow [usage modes](../protocol/USAGE.md).
+
 ## Close the loop
 
 Update only your own open items and newest note. For a material change route one event through [the bridge](../protocol/BRIDGE_SPEC.md). Use [paste mode](../protocol/PASTE_MODE.md) when needed. Distinguish proposed, saved and verified. Keep long evidence in a separate private document. End with the [session meter](../protocol/SESSION_METER.md).

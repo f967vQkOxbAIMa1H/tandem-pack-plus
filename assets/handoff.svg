@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 196" role="img" aria-labelledby="title desc">
+  <title id="title">One task, one bridge editor</title>
+  <desc id="desc">Manager records a request. Researcher reads the bridge and returns evidence to Manager for review. Only Manager saves the accepted update.</desc>
+  <style>
+    text{font-family:monospace;fill:#fcf1cd;text-anchor:middle;font-size:25px}
+    .note{font-size:21px;fill:#c4bff2}
+    .route{fill:none;stroke:#837aa9;stroke-width:3;stroke-dasharray:5 6}
+    .parcel{transform:translate(360px,83px);fill:#ff8e3c;stroke:#170a3a;stroke-width:2;animation:trip 8s steps(42,end) infinite}
+    @keyframes trip{0%,8%{transform:translate(112px,83px)}28%,36%{transform:translate(360px,83px)}56%,64%{transform:translate(608px,83px)}70%{transform:translate(608px,143px)}92%{transform:translate(112px,143px)}100%{transform:translate(112px,83px)}}
+    @media(prefers-reduced-motion:reduce){.parcel{animation:none;transform:translate(360px,83px)}}
+  </style>
+  <path fill="#16083b" d="M0 0h720v196H0z"/>
+  <text x="112" y="39">Manager</text><text x="360" y="39">BRIDGE.md</text><text x="608" y="39">Researcher</text>
+  <path class="route" d="M112 83H608V143H112Z"/>
+  <path fill="#fcf1cd" d="M225 75l13 8-13 8zm248 0l13 8-13 8zM241 135l-13 8 13 8zm248 0l-13 8 13 8z"/>
+  <text class="note" x="232" y="62">writes</text><text class="note" x="480" y="62">reads</text>
+  <path fill="#c4bff2" d="M102 73h20v20h-20zm496 0h20v20h-20zM350 69h20v28h-20z"/>
+  <text x="360" y="126" class="note">returns evidence</text>
+  <text x="360" y="180" class="note">Manager checks and saves</text>
+  <g class="parcel"><path d="M-16-11h32v22h-32z"/><path d="M-16-10 0 2 16-10" fill="none"/></g>
+</svg>

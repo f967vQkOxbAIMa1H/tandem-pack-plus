@@ -37,6 +37,10 @@ Check whether a proposed event ID is already present. Identical means no action.
 
 Lead with the result and link. Give one line per outstanding decision, with your recommendation. If the task is blocked, name the missing permission or artifact and any work completed independently. A review request never authorizes publication.
 
+## Usage check
+
+Use one active owner in Lean. Confirm independent capacity and sharing permission before a relay. Follow [usage modes](../protocol/USAGE.md).
+
 ## Close the loop
 
 Update only your own open items and newest note. For a material change route one event through [the bridge](../protocol/BRIDGE_SPEC.md). Use [paste mode](../protocol/PASTE_MODE.md) when needed. Distinguish proposed, saved and verified. Keep long evidence in a separate private document. End with the [session meter](../protocol/SESSION_METER.md).

@@ -41,6 +41,10 @@ Recommend one concrete change per flag. Ask which changes are approved before ed
 
 For a substantial job include the task ID, expected artifact, minimal context and deadline if confirmed. Keep responsibility for intake until Manager acknowledges. Do not start a second build while waiting.
 
+## Usage check
+
+Combine low-priority changes. No repetitive polling. A silent result does not justify an automatic retry. Follow [usage modes](../protocol/USAGE.md).
+
 ## Close the loop
 
 Update only your own open items and newest note. For a material change route one event through [the bridge](../protocol/BRIDGE_SPEC.md). Use [paste mode](../protocol/PASTE_MODE.md) when needed. Distinguish proposed, saved and verified. Keep long evidence in a separate private document. End with the [session meter](../protocol/SESSION_METER.md).

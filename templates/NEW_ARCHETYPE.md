@@ -17,3 +17,7 @@ Copy this file to archetypes with a short lowercase filename. Replace every brac
 ## Recovery
 
 [How to handle missing connectors, revoked access, conflicting state and a fresh chat.] Always support full SAVE blocks and BRIDGE LINES. Explain which role receives the result. Add no credentials, personal examples or volatile feature lists.
+
+## Usage evidence
+
+Document the observable usage unit, shared pools, warning behavior and unknowns in the capability register. Include one concrete conservation rule here.

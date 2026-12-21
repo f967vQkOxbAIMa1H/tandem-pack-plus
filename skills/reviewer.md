@@ -35,6 +35,10 @@ Example: Major, setup step 2. Two chats are told to replace the same file. Repla
 
 Return “accept,” “revise” or “blocked” with the evidence reviewed and remaining uncertainty. If nothing failed, state the limits of coverage. A passing review is not permission to send, merge or deploy.
 
+## Usage check
+
+Inspect the changed surface and one high-risk boundary first. Never drop a safety test to save output. Follow [usage modes](../protocol/USAGE.md).
+
 ## Close the loop
 
 Update only your own open items and newest note. For a material change route one event through [the bridge](../protocol/BRIDGE_SPEC.md). Use [paste mode](../protocol/PASTE_MODE.md) when needed. Distinguish proposed, saved and verified. Keep long evidence in a separate private document. End with the [session meter](../protocol/SESSION_METER.md).

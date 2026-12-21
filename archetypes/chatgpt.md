@@ -18,3 +18,7 @@ A task with a testable artifact or source list is easy to inspect. A separate ta
 Return a patch or report to Manager. Do not merge, publish or change accounts merely because a tool is present.
 
 Record working read and write scopes separately in section 1 of your own log. If access changes, stop writes, report what was actually saved and use [paste mode](../protocol/PASTE_MODE.md). For a fresh chat use the [handoff](../protocol/HANDOFF.md). Use only the approved duties in the active preset.
+
+## Usage default (opinion)
+
+Assume related tools might share capacity. Give a coding task one target and a test. Do not launch research and a build to answer the same question. See [usage modes](../protocol/USAGE.md) and the [provider limits table](../models/CAPABILITIES.md).

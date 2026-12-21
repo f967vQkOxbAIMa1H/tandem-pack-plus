@@ -18,3 +18,7 @@ Keeping the brief and editorial decisions together makes revisions easier. The d
 Move source collection to Researcher and request an independent critique before releasing a draft.
 
 Record working read and write scopes separately in section 1 of your own log. If access changes, stop writes, report what was actually saved and use [paste mode](../protocol/PASTE_MODE.md). For a fresh chat use the [handoff](../protocol/HANDOFF.md). Use only the approved duties in the active preset.
+
+## Usage default (opinion)
+
+Keep reusable reference material together. Give the next chat just the changed section. Avoid attaching the same archive for each correction. See [usage modes](../protocol/USAGE.md) and the [provider limits table](../models/CAPABILITIES.md).

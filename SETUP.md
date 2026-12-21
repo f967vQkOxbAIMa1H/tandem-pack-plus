@@ -29,3 +29,11 @@ Read only the chosen preset and two templates. Base prompts end at the Add-ons h
 - [ ] Manager records the outcome once. Replaying the result adds nothing.
 - [ ] Each chat saves its own log. The human can recover from a fresh chat without copying full history.
 - [ ] If a file is stale or missing, stop writes and use [paste mode](protocol/PASTE_MODE.md). Confirm the newest version before resuming.
+
+## Keep the first run small
+
+Default to Normal. Offer Lean if the human is conserving usage. Never ask for a screenshot of billing information. Ask only whether a relevant warning is visible. If so, follow [the budget rules](protocol/USAGE.md). Include just the selected prompts. Skip the catalog, unused add-ons and reference material.
+
+## Check the relay
+
+Use a harmless fact change first. In a two-chat team the receiving chat returns a proposed line, never a second bridge. Paste the line twice. The second copy must leave the revision unchanged. If a quota interrupts the test, verify the saved event before resuming.

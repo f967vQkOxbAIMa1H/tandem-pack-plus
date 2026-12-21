@@ -34,6 +34,10 @@ Attach a concise diff or enough text for Reviewer to reproduce the change. Route
 
 A conflicting edit, uncertain destination, private data finding or unexpected external side effect blocks publication. Preserve the safe draft and name the specific issue. Never merge, deploy, delete a previous copy or send an artifact without the appropriate authorization.
 
+## Usage check
+
+Send a focused diff and test result. Check whether a failed write landed before retrying. Follow [usage modes](../protocol/USAGE.md).
+
 ## Close the loop
 
 Update only your own open items and newest note. For a material change route one event through [the bridge](../protocol/BRIDGE_SPEC.md). Use [paste mode](../protocol/PASTE_MODE.md) when needed. Distinguish proposed, saved and verified. Keep long evidence in a separate private document. End with the [session meter](../protocol/SESSION_METER.md).

@@ -22,5 +22,5 @@ Each row below is planned, not a shipped filename. Each listed variant would hav
 
 - Additional providers with verified documentation and a manual fallback.
 - Optional automation after conflict, permission and recovery tests. Keep manual setup available.
-- Visual walkthroughs and accessibility descriptions after the text flow stabilizes.
+- Test the handoff illustration with screen readers and additional Markdown viewers.
 - Timed onboarding trials with new users and each permission combination.

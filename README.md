@@ -1,16 +1,24 @@
-# tandem-pack-plus
+![tandem pack+ — two computers share a note over a bridge](assets/relay.webp)
 
-Give each AI a job. Let the next chat see what actually happened. You can use this with one chat, two different providers or a team of three. The only state you need is a private folder of Markdown files.
+**Give your AI chats a shared notebook.** Pick the apps you use. Paste one prompt into each. When you open a fresh chat, it can pick up the last unfinished task without asking you to explain the whole project again.
 
-<!-- visual later -->
+[Pick a team](#pick-a-team) · [Try a handoff](#try-a-handoff) · [Manage usage](protocol/USAGE.md) · [Troubleshooting](#troubleshooting)
 
-## 60-second start
+## Why a bridge?
 
-Copy the address of this repository. Paste it into one chat with this message. Change the AI names to match yours.
+You ask one chat to check a draft. Another chat revises it. When you come back tomorrow, which version did the first chat actually check?
 
-> Set up tandem-pack-plus with ChatGPT and Gemini. Use the linked README and SETUP as reference for this task. Ask only for missing setup choices. Give me the matching preset, every startup prompt, an empty bridge, one log per agent and a first-day check. Use paste mode unless access is proven. Do not publish anything.
+Tandem Pack+ keeps those answers in plain Markdown. Each chat owns a short log. One Manager keeps the shared task list current. You choose what crosses between providers. You can try it with one chat and a notes app.
 
-If the chat cannot open links, pick a row below. Open the preset on GitHub, copy only the base blocks under Startup prompts (stop before Add-ons) into separate fresh chats and use the manual steps below. No download or account linking required for paste mode.
+## Start in 60 seconds
+
+Copy this repository's address. Paste it into a chat with the message below. Swap in your apps.
+
+> Set up tandem-pack-plus for ChatGPT and Gemini. Use README and SETUP as reference. Ask only for missing choices. Return the base prompts, an empty bridge and one log per agent. Start in paste mode. Keep the files private.
+
+If your chat can't open links, use the table. Copy the blocks under **Startup prompts** in the matching file. Stop at **Add-ons** unless you want a helper.
+
+## Pick a team
 
 | Your base apps | Open this preset | Sole bridge owner |
 |---|---|---|
@@ -22,7 +30,7 @@ If the chat cannot open links, pick a row below. Open the preset on GitHub, copy
 | ChatGPT + Gemini | [chatgpt+gemini](presets/chatgpt+gemini.md) | ChatGPT |
 | Claude + ChatGPT + Gemini | [claude+chatgpt+gemini](presets/claude+chatgpt+gemini.md) | Claude |
 
-## Manual setup in five steps
+## Manual setup
 
 For ChatGPT + Gemini, open [this preset](presets/chatgpt+gemini.md). ChatGPT gets Manager_CONTINUITY_LOG.md. Gemini gets Researcher_CONTINUITY_LOG.md. Both use BRIDGE.md. Start two chats, not three. If another chat handled setup, leave that setup chat idle.
 
@@ -33,6 +41,35 @@ For ChatGPT + Gemini, open [this preset](presets/chatgpt+gemini.md). ChatGPT get
 5. Save each returned log over its own prior copy after checking the version. Ask a fresh Manager chat to identify the open task using the saved files. Expect v2 and the same task ID. Stop the test before any real action.
 
 For guided setup see [SETUP](SETUP.md). See the [worked day](examples/claude+chatgpt-day.md) for a full round trip.
+
+## Try a handoff
+
+For the ChatGPT + Gemini preset, give Manager this test. “Compare the two notes below. Which fact changed? Ask Researcher for evidence.”
+
+- Note A — The box contains four notebooks.
+- Note B — The box contains six notebooks.
+
+![Manager saves the request. Researcher reads it and returns the evidence to Manager.](assets/handoff.svg)
+
+For other teams, substitute the assigned name. In a solo chat, switch roles. In two chats, paste Manager’s saved request into Researcher, then carry this kind of reply back.
+
+    Researcher.v1.1 | T1 | Researcher > Manager | READY | count changed from four to six | check both notes
+
+Manager checks both lines and records DONE. Paste the same reply again. The revision should stay put. [See a complete worked day](examples/claude+chatgpt-day.md).
+
+## When a limit interrupts you
+
+Say **“Use Lean for this task.”** One chat takes one bounded pass. It saves the next step before stopping at a cap. The [usage guide](protocol/USAGE.md) covers recovery and the [capability register](models/CAPABILITIES.md) lists the limits providers actually document. The exchange meter tells you when to start a fresh chat. It cannot tell you how much allowance remains.
+
+## Troubleshooting
+
+| Symptom | First check |
+|---|---|
+| Both chats claim the same job | Pause the second chat. Check the latest owner for that task ID. |
+| A chat can open the file but cannot save it | Request the complete SAVE block. Compare revisions before pasting. |
+| A fresh chat asks for the whole history | Give it the prompt, log header, rules, role, active items, latest note and relevant bridge entries. |
+| A second copy appears | Stop writes. Compare event IDs with the human before choosing the live copy. |
+| One chat reports a quota warning | Switch to Lean. Check for shared limits before opening another tool. |
 
 ## Skills on demand
 

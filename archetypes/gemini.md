@@ -18,3 +18,7 @@ A second source pass is useful when the first draft relies on one source. Reusin
 Send a finding with a locator and the smallest correction. Ask the human for missing private material instead of expanding the search.
 
 Record working read and write scopes separately in section 1 of your own log. If access changes, stop writes, report what was actually saved and use [paste mode](../protocol/PASTE_MODE.md). For a fresh chat use the [handoff](../protocol/HANDOFF.md). Use only the approved duties in the active preset.
+
+## Usage default (opinion)
+
+Start with a page range and a locator. Check the relevant feature before asking for another report. Avoid sending the whole source set again. See [usage modes](../protocol/USAGE.md) and the [provider limits table](../models/CAPABILITIES.md).

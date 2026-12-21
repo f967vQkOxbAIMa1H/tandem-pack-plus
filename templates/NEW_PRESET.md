@@ -28,3 +28,7 @@ Copy a complete block per identity from the closest preset. Replace names, logs,
 [Eligibility, transfer of duties, separate log, activation message, full prompt and fallback for each helper.]
 
 Test every block alone. Check that a duplicate event does not change state. Update the picker and roadmap.
+
+## Usage check
+
+Give every prompt a Lean rule, a hard-stop rule and a privacy check. Simulate shared limits with the Manager unavailable. Preserve queued events and do not create another editor.
