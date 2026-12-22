@@ -12,6 +12,8 @@ Tandem Pack+ keeps those answers in plain Markdown. Each chat owns a short log. 
 
 ## Start in 60 seconds
 
+Reviewing a ZIP? [Check the export](QA.md) first. A draft link must include its branch or commit. A root link opens the default branch.
+
 Copy this repository's address. Paste it into a chat with the message below. Swap in your apps.
 
 > Set up tandem-pack-plus for ChatGPT and Gemini. Use README and SETUP as reference. Ask only for missing choices. Return the base prompts, an empty bridge and one log per agent. Start in paste mode. Keep the files private.

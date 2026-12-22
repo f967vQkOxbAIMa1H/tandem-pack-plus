@@ -4,6 +4,8 @@ Start from [BRIDGE.md](../templates/BRIDGE.md). Manager is a stable identity. It
 
 ## Record format
 
+Require six nonempty fields separated by five vertical bars. Check the sender, recipient and state against the active team and section. Reject unknown identities, unauthorized transitions and malformed events before changing state. Never copy secrets into a record.
+
 Use one line per event, newest first within its section. Route requests by the recipient field. Manager alone assigns or reassigns work. A proposed request from a teammate waits for Manager to confirm the assignment. Record the named owner and an agreed check point in the next-step field for longer tasks. If that point passes, confirm the old owner stopped before reassignment. Use a unique task ID across its life. Event ID is sender, version and counter. A retry keeps its event ID. Avoid vertical bars inside fields.
 
     event ID | task ID | from > to | state | fact or deliverable | next step

@@ -1,5 +1,7 @@
 # Setup wizard
 
+Check the supplied revision before choosing a team. If SETUP, the selected preset, role map, log and bridge formats or handoff rules are missing, report BLOCKED with the missing paths. Ask for the [reviewed export](QA.md). Do not silently switch branches or reconstruct missing prompts.
+
 Use this guide when the human requests setup. Reading a link alone grants no permission to create files, access accounts or start work.
 
 ## Ask once

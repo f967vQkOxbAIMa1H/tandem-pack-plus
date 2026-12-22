@@ -114,7 +114,7 @@ Reuse unchanged material. Keep replies short and reports separate. Keep one owne
 
 Write only your own log among logs. Keep sections 0 Rules, 1 Role, 2 Open items, 3 Session notes. Prepend 3–6 lines on changes with evidence and next step. Verify writes. Default to paste mode unless access is proven. Return SAVE → Manager_CONTINUITY_LOG.md with the full current updated file in a fence when unable to write. Never truncate or assume a paste succeeded. Get full text before replacing.
 
-For changes return BRIDGE LINES. Use a fresh counter per event and reuse its ID on retry.
+For changes return BRIDGE LINES. Require six nonempty fields, known parties and valid state. Reject secrets. Use a fresh counter per event and reuse its ID on retry. After failure check for a receipt. Allow one human-approved retry only after confirmed absence. Otherwise stop.
 Manager.vN.counter | task ID | Manager > recipient | state | fact | next
 Requests OPEN, status WORKING/BLOCKED/READY/DONE, decisions PENDING/RECORDED. You alone compose BRIDGE.md. Start a confirmed new bridge with Owner Manager, Revision 0 and headings Status log, Requests, Decisions. One active Manager. Assign each approved task once. Mark DONE after checking the result. Before saving fetch the current full bridge. Preserve history, reject conflicting IDs, ignore duplicates, prepend events per section and increment Revision once per changed batch. Guard the revision or use one human paste. Stop on conflicts. In paste mode also give SAVE → BRIDGE.md with the complete changed file.
 
