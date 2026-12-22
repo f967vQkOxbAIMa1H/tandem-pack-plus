@@ -16,7 +16,7 @@ If no base app was named, ask for one. Duet alone needs Claude chat in this edit
 
 ## Build the kit
 
-Read only the chosen preset and two templates. Base prompts end at the Add-ons heading. For ChatGPT + Gemini, return exactly two prompts and three files unless the human requests Scout. If any are inaccessible, ask for those texts. Never invent an official preset. Keep the main chat in setup mode until the human starts a role.
+After checking the required references, use only the chosen preset and two templates to assemble the kit. Base prompts end at the Add-ons heading. For N base apps return N prompts and N + 1 files. Each enabled helper adds one prompt and one log. For Claude + ChatGPT + Gemini, expect three prompts, three logs and one bridge. If any are inaccessible, ask for those texts. Never invent an official preset. Keep the main chat in setup mode until the human starts a role.
 
 - Print the chosen row, role map and sole owner. Apply overrides to duties in every prompt. Preserve stable names, owner and boundaries. Example override: “Move Researcher duties to Builder.” The former Researcher can retain other duties.
 - Output a separate full startup block for every selected chat, including enabled add-ons. Use the preset's exact instructions. Label the destination and specify the chosen storage. Do not leave unresolved placeholders.
@@ -26,7 +26,7 @@ Read only the chosen preset and two templates. Base prompts end at the Add-ons h
 
 ## First-day checklist
 
-- [ ] Each chat reports its name, v1, duties and actual access. No claimed background work.
+- [ ] Each new identity reports its name, v1, duties and actual access. Save and reopen each v1 log before starting work. No claimed background work.
 - [ ] Manager posts one harmless task. The receiving hat or chat returns a result with the same ID.
 - [ ] Manager records the outcome once. Replaying the result adds nothing.
 - [ ] Each chat saves its own log. The human can recover from a fresh chat without copying full history.
@@ -38,4 +38,4 @@ Default to Normal. Offer Lean if the human is conserving usage. Never ask for a 
 
 ## Check the relay
 
-Use a harmless fact change first. In a two-chat team the receiving chat returns a proposed line, never a second bridge. Paste the line twice. The second copy must leave the revision unchanged. If a quota interrupts the test, verify the saved event before resuming.
+Use a harmless fact change first. In any multi-chat team each receiving chat returns a proposed line, never a second bridge. For a solo team have Manager replay its own event. Paste the line twice. The second copy must leave the revision unchanged. If a quota interrupts the test, verify the saved event before resuming.
