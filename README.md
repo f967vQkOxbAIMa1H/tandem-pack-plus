@@ -14,9 +14,11 @@ Tandem Pack+ keeps those answers in plain Markdown. Each chat owns a short log. 
 
 Reviewing a ZIP? [Check the export](QA.md) first. A draft link must include its branch or commit. A root link opens the default branch.
 
+**Using Claude, ChatGPT and Gemini for the first time?** [Start with the three-chat walkthrough](presets/claude+chatgpt+gemini.md#first-run). Claude becomes Manager. You need no existing manager, connectors or paid tools.
+
 Copy this repository's address. Paste it into a chat with the message below. Swap in your apps.
 
-> Set up tandem-pack-plus for ChatGPT and Gemini. Use README and SETUP as reference. Ask only for missing choices. Return the base prompts, an empty bridge and one log per agent. Start in paste mode. Keep the files private.
+> Set up tandem-pack-plus for Claude, ChatGPT and Gemini. Use README and SETUP as reference. Ask only for missing choices. Return the base prompts, an empty bridge and one log per agent. Start in paste mode. Keep the files private.
 
 If your chat can't open links, use the table. Copy the blocks under **Startup prompts** in the matching file. Stop at **Add-ons** unless you want a helper.
 
@@ -38,9 +40,9 @@ For ChatGPT + Gemini, open [this preset](presets/chatgpt+gemini.md). ChatGPT get
 
 1. Pick one row. Ignore add-ons until the base team works. For each app use the role name printed above its prompt as its stable agent name.
 2. Create a **private** folder. Save [BRIDGE.md](templates/BRIDGE.md) once. Set Owner to the first agent's name, Manager. Copy [the log](templates/AGENT_CONTINUITY_LOG.md) once per name as NAME_CONTINUITY_LOG.md. Replace NAME with the exact name. Start each at v0.
-3. Paste each prompt with that agent's log and the bridge. Start with Manager. In the other chats use the latest bridge. If a chat cannot read files, paste their text. Keep long-lived rules in the prompt.
+3. Paste each prompt with that agent's log and the bridge. Start with Manager. In the other chats use the latest bridge. If a chat cannot read files, paste their text. Save each returned v1 log before continuing. Verify the name and version in the saved file. Keep long-lived rules in the prompt.
 4. Ask Manager to produce one request, e.g. “Compare two generic note formats.” In solo mode switch hats. Otherwise carry the saved bridge to the assigned chat. Carry its reply lines back to Manager. Only Manager composes bridge updates.
-5. Save each returned log over its own prior copy after checking the version. Ask a fresh Manager chat to identify the open task using the saved files. Expect v2 and the same task ID. Stop the test before any real action.
+5. Save each returned log over its own prior copy after checking the version. Verify the latest bridge and Manager v1 log are saved. Retire the old Manager chat. Paste the full Manager prompt, saved log and latest bridge in a fresh chat. Expect Manager v2 and the same task ID with its actual status. Stop the test before any real action.
 
 For guided setup see [SETUP](SETUP.md). See the [worked day](examples/claude+chatgpt-day.md) for a full round trip.
 
@@ -53,7 +55,7 @@ For the ChatGPT + Gemini preset, give Manager this test. “Compare the two note
 
 ![Manager saves the request. Researcher reads it and returns the evidence to Manager.](assets/handoff.svg)
 
-For other teams, substitute the assigned name. In a solo chat, switch roles. In two chats, paste Manager’s saved request into Researcher, then carry this kind of reply back.
+For other teams, use the name assigned Researcher duties (Builder for Claude + ChatGPT). In a solo chat, switch roles and record a self-check. Otherwise pass the latest bridge and both notes to the assigned chat, then carry its proposed line back. Use the actual names, versions, task ID and next unused counter.
 
     Researcher.v1.1 | T1 | Researcher > Manager | READY | count changed from four to six | check both notes
 

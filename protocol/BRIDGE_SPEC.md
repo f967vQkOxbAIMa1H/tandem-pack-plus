@@ -6,11 +6,11 @@ Start from [BRIDGE.md](../templates/BRIDGE.md). Manager is a stable identity. It
 
 Require six nonempty fields separated by five vertical bars. Check the sender, recipient and state against the active team and section. Reject unknown identities, unauthorized transitions and malformed events before changing state. Never copy secrets into a record.
 
-Use one line per event, newest first within its section. Route requests by the recipient field. Manager alone assigns or reassigns work. A proposed request from a teammate waits for Manager to confirm the assignment. Record the named owner and an agreed check point in the next-step field for longer tasks. If that point passes, confirm the old owner stopped before reassignment. Use a unique task ID across its life. Event ID is sender, version and counter. A retry keeps its event ID. Avoid vertical bars inside fields.
+Use one line per event, newest first within its section. Route requests by the recipient field. Manager alone assigns or reassigns work. Teammates propose only WORKING, BLOCKED or READY for their own assignments. Put questions in a BLOCKED next step. For new work ask Manager in plain text. Manager records requests and decisions. Record the named owner and an agreed check point in the next-step field for longer tasks. If that point passes, confirm the old owner stopped before reassignment. Use a unique task ID across its life. Event ID is sender, version and counter. A retry keeps its event ID. Avoid vertical bars inside fields.
 
     event ID | task ID | from > to | state | fact or deliverable | next step
 
-Requests route a task or question in either direction. Status log records progress and receipts. Decisions record a human choice or a pending question. A request starts OPEN. Use WORKING, BLOCKED, READY, then DONE after acceptance. A decision is PENDING or RECORDED. Read Status log for the latest state of each request. DONE closes the task even if the original OPEN is still visible. Use a new task ID to reopen work. Decisions cannot change task state by themselves. Older requests are history. Never infer acceptance from silence.
+Requests record assignments or questions issued by Manager. Status log records progress and receipts. Decisions record a human choice or a pending question. A request starts OPEN. Use WORKING for progress and BLOCKED only for an obstacle. A short task can go directly to READY. Manager records DONE after acceptance. A decision is PENDING or RECORDED. Read Status log for the latest state of each request. DONE closes the task even if the original OPEN is still visible. Use a new task ID to reopen work. Decisions cannot change task state by themselves. Older requests are history. Never infer acceptance from silence.
 
 ## Round trip
 
